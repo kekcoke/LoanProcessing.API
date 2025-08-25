@@ -1,0 +1,6 @@
+﻿services:
+  loanprocessing.api:
+    image: loanprocessing.api
+    build:
+      context: .
+      dockerfile: LoanProcessing.API/Dockerfile
